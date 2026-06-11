@@ -49,7 +49,7 @@ Currently studying Computer Science at **Diredawa University**, where I'm improv
 - Web Development
 - User Interface Design
 - Problem Solving
-
+- Java
 ---
 
 ## 🏆 Featured Projects
@@ -59,6 +59,7 @@ Here are some projects I have built or am working on:
 🚀 Frontend Web Applications  
 🎨 Responsive UI Designs  
 ⚡ Interactive JavaScript Projects  
+🎨 Graphic Design
 
 *More projects coming soon!*
 
@@ -73,10 +74,10 @@ Here are some projects I have built or am working on:
 ## 🌱 Currently Learning & Exploring
 
 - Advanced React patterns
-- State management (Redux, Zustand)
+- Java 
 - TypeScript
 - Next.js development
-- UI/UX improvements
+- Graphics
 - Frontend performance optimization
 
 ---
@@ -84,7 +85,6 @@ Here are some projects I have built or am working on:
 ## 🤝 Let's Connect
 
 I'm excited to collaborate on frontend projects, learn from other developers, and contribute to the developer community!
-
 ---
 
 ## 💡 What I'm Passionate About
@@ -93,7 +93,8 @@ I'm excited to collaborate on frontend projects, learn from other developers, an
 🎨 Building responsive web experiences  
 🔧 Writing reusable and maintainable code  
 📚 Learning new frontend technologies  
-🚀 Turning ideas into real applications  
+🚀 Turning ideas into real applications 
+🎨 Graphics Design
 
 ---
 
@@ -102,6 +103,7 @@ I'm excited to collaborate on frontend projects, learn from other developers, an
 - 🎓 CS Student at Diredawa University
 - 💻 Frontend Developer
 - ⚛️ React Developer
+- 🎨 Graphics
 - 📚 Always learning & improving
 - 🤝 Open to collaborations
 
